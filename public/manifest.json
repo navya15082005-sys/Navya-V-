@@ -1,0 +1,22 @@
+{
+  "short_name": "Navdrash",
+  "name": "Navdrash: Stories, Education & Careers",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/navdrash/192/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/navdrash/512/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F9FAFB",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#000000",
+  "description": "Educational stories, job listings, and resume builder."
+}
